@@ -8,7 +8,7 @@ Undergraduate student in Computer Science and Engineering at the National Instit
 
 ### About Me
 
-- **Currently working on:** Machine learning pipelines, NLP-driven document intelligence systems.
+- **Currently working on:** Machine learning pipelines, NLP, Computer Vision etc.
 - **Looking to collaborate on:** Open-source AI/ML tooling, machine learning and NLP projects, and high-performance backend systems.
 - **Currently learning:** Advanced deep learning architectures, system design for distributed services, and performance optimization with ONNX/CUDA.
 - **Interests:** Applied machine learning, natural language processing, and scalable API design.
